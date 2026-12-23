@@ -1,0 +1,30 @@
+{
+  "name": "remotion-demo",
+  "private": true,
+  "scripts": {
+    "check": "tsx scripts/check-story.ts",
+    "sheets": "node scripts/sheets.mjs",
+    "audio": "node scripts/make-audio.mjs",
+    "make": "node scripts/prepare.mjs",
+    "render:cloud": "node scripts/cloud-render.mjs",
+    "render": "node scripts/render.mjs story 2",
+    "build": "npm run make && npm run render",
+    "catalog": "tsx scripts/check-story.ts --catalog && remotion still Catalog out/kiem-tra/thu-vien.png --scale=0.6",
+    "studio": "remotion studio",
+    "tool": "node tool/server.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "@remotion/google-fonts": "^4.0.540",
+    "@remotion/player": "4.0.540",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.540"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "esbuild": "0.28.1",
+    "tsx": "^4.19.2",
+    "typescript": "5.6.3"
+  }
+}

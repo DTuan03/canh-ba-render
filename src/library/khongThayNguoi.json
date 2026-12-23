@@ -1,0 +1,7 @@
+{
+  "kien": { "base": "youngMan", "hair": "messy", "hairColor": "#1B1820", "skin": "#E9C29C", "build": "thin", "shirt": "#D9A02E", "pants": "#34425A", "collar": "canh", "trim": null },
+  "dat": { "base": "youngMan", "hair": "short", "hairColor": "#6A3A1E", "skin": "#D9A780", "build": "stout", "shirt": "#B4343A", "pants": "#26242E", "trim": null },
+  "my": { "base": "youngWoman", "hair": "long", "hairColor": "#231C28", "skin": "#F4D8C2", "shirt": "#B597D8", "pants": "#3E5478" },
+  "me": { "base": "mother", "hair": "bun", "hairColor": "#4A4442", "headwear": null, "skin": "#CB9A74", "wrinkles": true, "shirt": "#5F8A78", "pants": "#2A2630" },
+  "cuu": { "base": "grandpa", "hair": "short", "hairColor": "#EDEAE2", "headwear": "khanDong", "hatColor": "#2A282E", "skin": "#DDB48E", "wrinkles": true, "beard": null, "shirt": "#3C3A44", "pants": "#EDE6D4", "robe": "#3C3A44" }
+}
