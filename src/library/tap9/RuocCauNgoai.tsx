@@ -1,0 +1,38 @@
+import React from "react";
+import { useCurrentFrame } from "remotion";
+import type { BgTap } from "./kieu";
+import { Chu, LN, Ng, Oi, P, Quang, R, r01, useHas, useUid, W } from "./RuocCauChung";
+
+/* CHỢ HUYỆN: sạp quần áo trẻ con; Ốc ngồi học dưới gầm sạp. Tập "Rước Cậu về nuôi". */
+/** áo trẻ con treo móc. Gốc = móc */
+const AoBe: React.FC<{ x: number; y: number; c: string; s?: number; i?: number; vay?: boolean }> = ({ x, y, c, s = 1, i = 0, vay }) => { const f = useCurrentFrame(); return <g transform={`translate(${x} ${y}) rotate(${Math.sin(f / 26 + i) * 2.4}) scale(${s})`}><path d="M0 -20 q14 0 8 14 L0 0" stroke={LN} strokeWidth={5} fill="none" /><P d={vay ? "M-18 4 L-50 34 L-34 62 L-24 54 L-58 150 H58 L24 54 L34 62 L50 34 L18 4 Q0 18 -18 4Z" : "M-18 4 L-56 38 L-38 66 L-32 60 V140 H32 V60 L38 66 L56 38 L18 4 Q0 18 -18 4Z"} f={c} w={5} />{i % 3 === 0 && <path d="M0 74 q-20 -22 -26 0 q4 18 26 30 q22 -12 26 -30 q-6 -22 -26 0Z" fill="#fff" />}{i % 3 === 1 && <path d="M-30 80 H30 M-30 100 H30" stroke="#fff" strokeWidth={8} />}{i % 3 === 2 && <g><circle cy={88} r={17} fill="#FFE34A" stroke={LN} strokeWidth={3} /><path d="M-6 84 v2 M6 84 v2 M-7 92 q7 7 14 0" stroke={LN} strokeWidth={3} fill="none" /></g>}</g>; };
+const M = ["#E8584A", "#5AA8E0", "#F6C84A", "#6EB85A", "#E88AB0", "#A88AD8", "#F08A4A", "#4EB0A8"];
+const Cho: React.FC<{ variant?: string }> = ({ variant }) => {
+  const has = useHas(variant), f = useCurrentFrame(), id = useUid();
+  if (has("gam")) return <g>{/* cận gầm sạp: Ốc ngồi học */}<rect x={-120} y={-120} width={W + 240} height={2160} fill="#7A6A78" /><P d="M-120 -120 H1200 V420 H-120Z" f="#D8705A" w={10} />{Array.from({ length: 9 }).map((_, i) => <P key={i} d={`M${i * 130 - 60} 250 q60 -50 120 0 V420 h-120Z`} f={M[(i * 3) % 8]} w={6} />)}<P d="M-120 410 H1200 V500 H-120Z" f="#C8904A" w={10} /><path d="M60 500 V1700 M1020 500 V1700" stroke={LN} strokeWidth={64} /><path d="M60 500 V1700 M1020 500 V1700" stroke="#9A6434" strokeWidth={48} />{[[180, 700, 190, 260, "#C89A5E"], [170, 960, 230, 300, "#B8864A"], [800, 860, 180, 380, "#D0A468"]].map(([x, y, w, h, c], i) => <g key={i}><R x={x as number} y={y as number} w={w as number} h={h as number} f={c as string} k={8} /><path d={`M${(x as number) + (w as number) / 2} ${y} v${h}`} stroke="#8A6234" strokeWidth={14} /></g>)}<P d="M-120 1260 H1200 V2060 H-120Z" f="#A88A78" w={8} />{Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M-120 ${1330 + i * 60 + i * i * 12} H1200`} stroke="#6A4A40" strokeWidth={5} opacity={0.4} />)}<P d="M160 1470 H920 L1000 1700 H80Z" f="#5A8CC0" w={8} /><Quang x={540} y={900} r={640} k={0.5} c="#FFE0A0" /><Ng who="oc" x={540} y={1650} size={1240} p="sit" e="neutral" /><g transform="translate(540 1530)"><R x={-210} y={-20} w={420} h={150} f="#C89A5E" k={9} /><P d="M-150 -26 L-120 -86 H120 L150 -26Z" f="#FDFBF2" w={7} /><path d="M0 -84 V-28 M-104 -68 h84 M-112 -48 h90 M22 -68 h80" stroke="#5A7AB0" strokeWidth={6} /><path d={`M${46 + Math.sin(f / 5) * 20} -44 l40 -74`} stroke={LN} strokeWidth={16} strokeLinecap="round" /><path d={`M${48 + Math.sin(f / 5) * 20} -48 l36 -66`} stroke="#F2A83A" strokeWidth={8} strokeLinecap="round" /></g><Oi k={0.4} /></g>;
+  return (
+    <g><defs><linearGradient id={id} x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#F2C88A" /><stop offset="100%" stopColor="#F8E8C0" /></linearGradient></defs><rect x={-120} y={-120} width={W + 240} height={1440} fill={`url(#${id})`} />
+      {/* nhà lồng chợ, sạp xa */}
+      {Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M${540 + (i - 2.5) * 130} 460 L${540 + (i - 2.5) * 420} -120`} stroke="#A87A54" strokeWidth={14} />)}<path d="M-120 200 H1200 M-120 380 H1200" stroke="#A87A54" strokeWidth={11} />{[[30, "#6EB85A"], [250, "#E8584A"], [830, "#5AA8E0"], [1010, "#F6C84A"]].map(([x, c], i) => <g key={i} opacity={0.75}><P d={`M${(x as number) - 110} 640 L${(x as number) - 80} 540 H${(x as number) + 80} L${(x as number) + 110} 640Z`} f={c as string} w={5} /><R x={(x as number) - 90} y={640} w={180} h={260} f="#C8A880" k={5} />{[0, 1, 2].map((k) => <circle key={k} cx={(x as number) - 50 + k * 50} cy={760} r={22} fill={M[(i + k) % 8]} stroke={LN} strokeWidth={4} />)}</g>)}
+      <R x={370} y={130} w={340} h={86} f="#2E7A5A" k={7} /><Chu x={540} y={192} s={50} b={900} c="#fff" a="middle">CHỢ HUYỆN</Chu>
+      <rect x={-120} y={1290} width={W + 240} height={780} fill="#B89A86" /><path d="M-120 1290 H1200" stroke={LN} strokeWidth={6} />{Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M-120 ${1350 + i * 56 + i * i * 14} H1200`} stroke="#7A5A4A" strokeWidth={5} opacity={0.35} />)}
+      {has("khach") && <g style={{ filter: "saturate(.85)" }}><Ng who="k7" x={140} y={1330} size={700} e="happy" p="hold" /><Ng who="k5" x={960} y={1330} size={690} e="happy" flip seed={3} /></g>}
+      {/* sạp: giàn treo và quầy */}
+      <path d="M90 1300 V320 H990 V1300" stroke={LN} strokeWidth={32} fill="none" /><path d="M90 1300 V320 H990 V1300" stroke="#8AA4B4" strokeWidth={18} fill="none" /><path d="M90 640 H990" stroke={LN} strokeWidth={13} />{Array.from({ length: 7 }).map((_, i) => <AoBe key={i} x={170 + i * 124} y={346} c={M[i % 8]} i={i} vay={i % 3 === 1} s={1.05} />)}{[0, 1, 5, 6].map((i) => <AoBe key={i} x={170 + i * 124} y={660} c={M[(i + 4) % 8]} i={i + 2} vay={i % 2 === 0} s={0.95} />)}
+      <R x={420} y={530} w={240} h={84} f="#FFE34A" k={7} r={6} /><Chu x={540} y={590} s={46} b={900} c="#C8281E" a="middle">GIẢM 50%</Chu>
+      {!has("khongNguoi") && <g><Ng who="lap" x={330} y={1470} size={900} p={has("tien") ? "wave" : "idle"} e={has("tien") ? "happy" : "sad"} them={has("tien") ? { prop: "tap:ruocCauTien" } : undefined} />{!has("tien") && !has("khach") && <g transform="translate(330 770)"><ellipse cy={Math.sin(f / 22) * 3} rx={17} ry={21} fill="#7A2A2A" stroke={LN} strokeWidth={5} /></g>}<Ng who="dung" x={750} y={1470} size={870} p="hold" e={has("tien") ? "happy" : "sad"} flip seed={4} /></g>}
+      <P d="M20 1160 H1060 L1100 1230 H-20Z" f="#E0A868" w={9} />{Array.from({ length: 8 }).map((_, i) => <g key={i} transform={`translate(${100 + i * 126} 1196)`}>{[0, 1, 2].slice(0, 1 + Math.floor(r01(i, 4) * 3)).map((k) => <P key={k} d={`M-50 ${-k * 24} q0 -24 14 -24 H42 q12 0 12 24Z`} f={M[(i * 3 + k) % 8]} w={5} />)}</g>)}
+      <P d="M-20 1230 H1100 V1262 H-20Z" f="#B8743A" w={8} /><P d="M0 1262 H1080 V1330 Q1035 1360 990 1330 T900 1330 T810 1330 T720 1330 T630 1330 T540 1330 T450 1330 T360 1330 T270 1330 T180 1330 T90 1330 T0 1330Z" f="#D8705A" w={7} />{[40, 1040].map((x) => <R key={x} x={x - 20} y={1262} w={40} h={440} f="#9A6434" k={8} />)}
+      {/* gầm sạp: Ốc ngồi học */}
+      <rect x={64} y={1340} width={952} height={330} fill="#3A2A34" opacity={0.42} />{!has("khongOc") && <g><Ng who="oc" x={560} y={1690} size={640} p="sit" e="neutral" /><P d="M470 1660 L488 1628 H636 L654 1660 V1700 H470Z" f="#C89A5E" w={6} /><P d="M500 1640 L512 1616 H612 L624 1640Z" f="#FDFBF2" w={5} /></g>}<R x={130} y={1500} w={170} h={180} f="#C89A5E" k={7} /><R x={820} y={1470} w={160} h={210} f="#B8864A" k={7} /><path d="M215 1504 V1678 M900 1474 V1678" stroke="#8A6234" strokeWidth={13} />
+      <Oi k={0.2} /></g>
+  );
+};
+export const NGOAI_BG: Record<string, BgTap> = {
+  ruocCauCho: {
+    label: "SẠP QUẦN ÁO TRẺ CON ở chợ huyện: áo treo hai tầng, quầy, anh Lập và chị Dung đứng sau quầy (vẽ sẵn), bé Ốc ngồi học dưới gầm sạp; khách đứng trước x≈0,15 / 0,85 y≈1760",
+    outdoor: true,
+    variants: { tien: "anh Lập giơ tiền, vui", khach: "có người đi chợ", gam: "cận gầm sạp: Ốc kê thùng các tông viết bài", khongNguoi: "không có hai vợ chồng", khongOc: "không có Ốc" },
+    render: (v) => <Cho variant={v} />,
+  },
+};

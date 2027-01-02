@@ -1,0 +1,1591 @@
+{
+  "total": 13093,
+  "scenes": [
+    {
+      "durationInFrames": 159,
+      "chunks": [
+        {
+          "text": "Năm triệu này,",
+          "from": 15,
+          "to": 61
+        },
+        {
+          "text": "ta không nhận.",
+          "from": 61,
+          "to": 139
+        }
+      ],
+      "audio": "audio/s01.wav",
+      "audioFrom": 15
+    },
+    {
+      "durationInFrames": 258,
+      "chunks": [
+        {
+          "text": "Điện ấy bán giá Thánh như quán bán món.",
+          "from": 5,
+          "to": 88
+        },
+        {
+          "text": "Khách đặt vị nào,",
+          "from": 88,
+          "to": 109
+        },
+        {
+          "text": "đêm ấy vị ấy về,",
+          "from": 109,
+          "to": 171
+        },
+        {
+          "text": "đắt nhất là Ông Hoàng Bảy,",
+          "from": 171,
+          "to": 219
+        },
+        {
+          "text": "năm triệu.",
+          "from": 219,
+          "to": 250
+        }
+      ],
+      "audio": "audio/s02.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 100,
+      "chunks": [
+        {
+          "text": "Có một người khách tháng",
+          "from": 5,
+          "to": 32
+        },
+        {
+          "text": "nào cũng đặt Ông Bảy.",
+          "from": 32,
+          "to": 92
+        }
+      ],
+      "audio": "audio/s03.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 238,
+      "chunks": [
+        {
+          "text": "Đến lần thứ mười lăm,",
+          "from": 5,
+          "to": 36
+        },
+        {
+          "text": "Ông về thật,",
+          "from": 36,
+          "to": 68
+        },
+        {
+          "text": "lần đầu tiên trên người ông thầy ấy.",
+          "from": 68,
+          "to": 146
+        },
+        {
+          "text": "Và Ông không nhận năm triệu.",
+          "from": 146,
+          "to": 215
+        }
+      ],
+      "audio": "audio/s04.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 108,
+      "chunks": []
+    },
+    {
+      "durationInFrames": 222,
+      "chunks": [
+        {
+          "text": "Hôm ấy tôi theo bà Mến",
+          "from": 30,
+          "to": 81
+        },
+        {
+          "text": "về Thủy Nguyên ăn giỗ,",
+          "from": 81,
+          "to": 126
+        },
+        {
+          "text": "tối ra chợ Núi Đèo ăn bánh đa cua.",
+          "from": 126,
+          "to": 214
+        }
+      ],
+      "audio": "audio/s06.wav",
+      "audioFrom": 30
+    },
+    {
+      "durationInFrames": 220,
+      "chunks": [
+        {
+          "text": "Chị chủ quán vừa chan nước vừa liếc",
+          "from": 5,
+          "to": 65
+        },
+        {
+          "text": "cái điện thoại dựng vào ống đũa.",
+          "from": 65,
+          "to": 146
+        },
+        {
+          "text": "Trong máy đang có người hầu đồng.",
+          "from": 146,
+          "to": 212
+        }
+      ],
+      "audio": "audio/s07.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 209,
+      "chunks": [
+        {
+          "text": "Điện nhà em đấy bà ạ.",
+          "from": 5,
+          "to": 72
+        },
+        {
+          "text": "Chồng em hầu.",
+          "from": 72,
+          "to": 130
+        },
+        {
+          "text": "Tối nào em cũng mở.",
+          "from": 130,
+          "to": 201
+        }
+      ],
+      "audio": "audio/s08.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 255,
+      "chunks": [
+        {
+          "text": "Góc quán,",
+          "from": 5,
+          "to": 34
+        },
+        {
+          "text": "con bé mười hai tuổi đang làm bài",
+          "from": 34,
+          "to": 124
+        },
+        {
+          "text": "thì cầm máy của mẹ đọc một tin nhắn,",
+          "from": 124,
+          "to": 209
+        },
+        {
+          "text": "rồi chìa ra.",
+          "from": 209,
+          "to": 247
+        }
+      ],
+      "audio": "audio/s09.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 163,
+      "chunks": [
+        {
+          "text": "Mẹ ơi,",
+          "from": 5,
+          "to": 24
+        },
+        {
+          "text": "người ta lại nhắn hỏi.",
+          "from": 24,
+          "to": 84
+        },
+        {
+          "text": "Tháng này mẹ còn không?",
+          "from": 84,
+          "to": 155
+        }
+      ],
+      "audio": "audio/s10.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 194,
+      "chunks": [
+        {
+          "text": "Chị Yến không trả lời.",
+          "from": 5,
+          "to": 51
+        },
+        {
+          "text": "Chị úp cái máy xuống,",
+          "from": 51,
+          "to": 101
+        },
+        {
+          "text": "múc thêm cho bà Mến một muôi cua.",
+          "from": 101,
+          "to": 168
+        }
+      ],
+      "audio": "audio/s11.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 165,
+      "chunks": [
+        {
+          "text": "Chồng chị là anh Cường.",
+          "from": 30,
+          "to": 76
+        },
+        {
+          "text": "Khách của điện anh phần lớn ở trên mạng.",
+          "from": 76,
+          "to": 157
+        }
+      ],
+      "audio": "audio/s12.wav",
+      "audioFrom": 30
+    },
+    {
+      "durationInFrames": 142,
+      "chunks": [
+        {
+          "text": "Đặt giá nào thì chuyển khoản trước ba ngày,",
+          "from": 5,
+          "to": 86
+        },
+        {
+          "text": "gửi sớ qua tin nhắn.",
+          "from": 86,
+          "to": 134
+        }
+      ],
+      "audio": "audio/s13.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 136,
+      "chunks": [
+        {
+          "text": "Đêm hầu,",
+          "from": 5,
+          "to": 25
+        },
+        {
+          "text": "sớ đọc lên sóng,",
+          "from": 25,
+          "to": 64
+        },
+        {
+          "text": "giá ấy về,",
+          "from": 64,
+          "to": 90
+        },
+        {
+          "text": "khách ở nhà xem.",
+          "from": 90,
+          "to": 128
+        }
+      ],
+      "audio": "audio/s14.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 228,
+      "chunks": [
+        {
+          "text": "Giá nào về là quyền các Ngài.",
+          "from": 5,
+          "to": 91
+        },
+        {
+          "text": "Chú ghi giá tiền thế này,",
+          "from": 91,
+          "to": 153
+        },
+        {
+          "text": "lỡ Ngài không về thì sao?",
+          "from": 153,
+          "to": 220
+        }
+      ],
+      "audio": "audio/s15.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 208,
+      "chunks": [
+        {
+          "text": "Bác ơi,",
+          "from": 5,
+          "to": 24
+        },
+        {
+          "text": "bát bánh đa người ta còn được chọn cua.",
+          "from": 24,
+          "to": 113
+        },
+        {
+          "text": "Ngài không về thì cháu về.",
+          "from": 113,
+          "to": 182
+        }
+      ],
+      "audio": "audio/s16.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 163,
+      "chunks": [
+        {
+          "text": "Ai thấy chuyện cuốn",
+          "from": 5,
+          "to": 46
+        },
+        {
+          "text": "thì nhấn theo dõi Canh Ba nhé,",
+          "from": 46,
+          "to": 102
+        },
+        {
+          "text": "đêm nào cũng có chuyện.",
+          "from": 102,
+          "to": 155
+        }
+      ],
+      "audio": "audio/s17.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 277,
+      "chunks": [
+        {
+          "text": "Mười ba năm trước,",
+          "from": 30,
+          "to": 76
+        },
+        {
+          "text": "anh Cường là thợ hàn xưởng tàu,",
+          "from": 76,
+          "to": 142
+        },
+        {
+          "text": "theo hầu ở đền làng từ bé,",
+          "from": 142,
+          "to": 209
+        },
+        {
+          "text": "mê nhất giá Ông Hoàng Bảy.",
+          "from": 209,
+          "to": 269
+        }
+      ],
+      "audio": "audio/s18.wav",
+      "audioFrom": 30
+    },
+    {
+      "durationInFrames": 141,
+      "chunks": [
+        {
+          "text": "Hôm cưới,",
+          "from": 5,
+          "to": 29
+        },
+        {
+          "text": "anh dắt chị ra trước ban Ông,",
+          "from": 29,
+          "to": 97
+        },
+        {
+          "text": "hứa một câu.",
+          "from": 97,
+          "to": 133
+        }
+      ],
+      "audio": "audio/s19.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 201,
+      "chunks": [
+        {
+          "text": "Bao giờ Ông về trên anh thật,",
+          "from": 5,
+          "to": 54
+        },
+        {
+          "text": "anh mới nhận tiền của ai.",
+          "from": 54,
+          "to": 105
+        },
+        {
+          "text": "Chưa về thì anh chỉ đi thắp hương thôi.",
+          "from": 105,
+          "to": 178
+        }
+      ],
+      "audio": "audio/s20.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 184,
+      "chunks": [
+        {
+          "text": "Mười năm,",
+          "from": 5,
+          "to": 33
+        },
+        {
+          "text": "Ông không về.",
+          "from": 33,
+          "to": 65
+        },
+        {
+          "text": "Xưởng tàu cắt người,",
+          "from": 65,
+          "to": 110
+        },
+        {
+          "text": "anh mở tiệm sửa xe,",
+          "from": 110,
+          "to": 152
+        },
+        {
+          "text": "lỗ.",
+          "from": 152,
+          "to": 176
+        }
+      ],
+      "audio": "audio/s21.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 254,
+      "chunks": [
+        {
+          "text": "Một đêm anh xem một",
+          "from": 5,
+          "to": 55
+        },
+        {
+          "text": "ông thầy hầu trên mạng,",
+          "from": 55,
+          "to": 113
+        },
+        {
+          "text": "tiền lễ chuyển vào ầm ầm.",
+          "from": 113,
+          "to": 158
+        },
+        {
+          "text": "Tuần sau anh mua bộ áo lam.",
+          "from": 158,
+          "to": 246
+        }
+      ],
+      "audio": "audio/s22.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 217,
+      "chunks": [
+        {
+          "text": "Ông Khoát kể,",
+          "from": 5,
+          "to": 41
+        },
+        {
+          "text": "anh diễn giá Ông động",
+          "from": 41,
+          "to": 87
+        },
+        {
+          "text": "tác nào cũng đúng lề.",
+          "from": 87,
+          "to": 160
+        },
+        {
+          "text": "Chỉ có điếu thuốc.",
+          "from": 160,
+          "to": 209
+        }
+      ],
+      "audio": "audio/s23.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 253,
+      "chunks": [
+        {
+          "text": "Đêm nào diễn giá Ông,",
+          "from": 5,
+          "to": 56
+        },
+        {
+          "text": "anh rít một hơi,",
+          "from": 56,
+          "to": 107
+        },
+        {
+          "text": "cắm lên ban,",
+          "from": 107,
+          "to": 143
+        },
+        {
+          "text": "nó tắt ngay.",
+          "from": 143,
+          "to": 181
+        },
+        {
+          "text": "Châm lại,",
+          "from": 181,
+          "to": 213
+        },
+        {
+          "text": "lại tắt.",
+          "from": 213,
+          "to": 245
+        }
+      ],
+      "audio": "audio/s24.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 130,
+      "chunks": [
+        {
+          "text": "Anh không để ý.",
+          "from": 5,
+          "to": 45
+        },
+        {
+          "text": "Ông Khoát thì để ý.",
+          "from": 45,
+          "to": 98
+        }
+      ],
+      "audio": "audio/s25.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 312,
+      "chunks": [
+        {
+          "text": "Trong sổ đặt có một khách đều nhất,",
+          "from": 24,
+          "to": 91
+        },
+        {
+          "text": "tên Hương,",
+          "from": 91,
+          "to": 118
+        },
+        {
+          "text": "ở Kiến An.",
+          "from": 118,
+          "to": 145
+        },
+        {
+          "text": "Tháng nào cũng đặt Ông Bảy,",
+          "from": 145,
+          "to": 211
+        },
+        {
+          "text": "chuyển trước đúng ba ngày,",
+          "from": 211,
+          "to": 265
+        },
+        {
+          "text": "chưa hỏi han gì.",
+          "from": 265,
+          "to": 304
+        }
+      ],
+      "audio": "audio/s26.wav",
+      "audioFrom": 24
+    },
+    {
+      "durationInFrames": 173,
+      "chunks": [
+        {
+          "text": "Anh Cường mở thông báo ngân hàng,",
+          "from": 5,
+          "to": 82
+        },
+        {
+          "text": "đọc đúng một dòng:",
+          "from": 82,
+          "to": 114
+        },
+        {
+          "text": "cộng năm triệu.",
+          "from": 114,
+          "to": 165
+        }
+      ],
+      "audio": "audio/s27.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 172,
+      "chunks": [
+        {
+          "text": "Con là Hương,",
+          "from": 5,
+          "to": 42
+        },
+        {
+          "text": "ở Kiến An.",
+          "from": 42,
+          "to": 56
+        },
+        {
+          "text": "Con không xin tài,",
+          "from": 56,
+          "to": 135
+        },
+        {
+          "text": "không xin lộc.",
+          "from": 135,
+          "to": 164
+        }
+      ],
+      "audio": "audio/s28.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 254,
+      "chunks": [
+        {
+          "text": "Con xin Ông về trên",
+          "from": 5,
+          "to": 58
+        },
+        {
+          "text": "chồng con một lần thật.",
+          "from": 58,
+          "to": 119
+        },
+        {
+          "text": "Một lần thôi,",
+          "from": 119,
+          "to": 171
+        },
+        {
+          "text": "cho anh ấy biết thật là thế nào.",
+          "from": 171,
+          "to": 246
+        }
+      ],
+      "audio": "audio/s29.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 153,
+      "chunks": [
+        {
+          "text": "Năm triệu một tháng để nghe đọc một câu.",
+          "from": 5,
+          "to": 92
+        },
+        {
+          "text": "Khách quý thế,",
+          "from": 92,
+          "to": 103
+        },
+        {
+          "text": "bác nhỉ.",
+          "from": 103,
+          "to": 145
+        }
+      ],
+      "audio": "audio/s30.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 220,
+      "chunks": [
+        {
+          "text": "Câu sớ ấy ông Khoát đọc mười bốn lần,",
+          "from": 5,
+          "to": 83
+        },
+        {
+          "text": "y nguyên từng chữ.",
+          "from": 83,
+          "to": 123
+        },
+        {
+          "text": "Anh Cường chưa nghe lấy một lần.",
+          "from": 123,
+          "to": 188
+        }
+      ],
+      "audio": "audio/s31.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 214,
+      "chunks": [
+        {
+          "text": "Khuya,",
+          "from": 24,
+          "to": 41
+        },
+        {
+          "text": "đi qua quán lần nữa,",
+          "from": 41,
+          "to": 87
+        },
+        {
+          "text": "tôi thấy chị Yến dốc",
+          "from": 87,
+          "to": 124
+        },
+        {
+          "text": "cái hộp sắt lên bàn,",
+          "from": 124,
+          "to": 173
+        },
+        {
+          "text": "đếm tiền lẻ.",
+          "from": 173,
+          "to": 206
+        }
+      ],
+      "audio": "audio/s32.wav",
+      "audioFrom": 24
+    },
+    {
+      "durationInFrames": 111,
+      "chunks": [
+        {
+          "text": "Mẹ ơi,",
+          "from": 5,
+          "to": 44
+        },
+        {
+          "text": "tiền học kỳ này của con đấy.",
+          "from": 44,
+          "to": 103
+        }
+      ],
+      "audio": "audio/s33.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 103,
+      "chunks": [
+        {
+          "text": "Lần này thôi.",
+          "from": 5,
+          "to": 38
+        },
+        {
+          "text": "Lần cuối.",
+          "from": 38,
+          "to": 66
+        },
+        {
+          "text": "Mẹ hứa.",
+          "from": 66,
+          "to": 95
+        }
+      ],
+      "audio": "audio/s34.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 298,
+      "chunks": [
+        {
+          "text": "Tối thứ Bảy điện nhà",
+          "from": 5,
+          "to": 82
+        },
+        {
+          "text": "em có giá Ông Bảy.",
+          "from": 82,
+          "to": 122
+        },
+        {
+          "text": "Bà lên xem cho em một hôm.",
+          "from": 122,
+          "to": 191
+        },
+        {
+          "text": "Em…",
+          "from": 191,
+          "to": 219
+        },
+        {
+          "text": "em không dám lên.",
+          "from": 219,
+          "to": 272
+        }
+      ],
+      "audio": "audio/s35.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 257,
+      "chunks": [
+        {
+          "text": "Tối thứ Bảy,",
+          "from": 24,
+          "to": 55
+        },
+        {
+          "text": "tôi với bà Mến đứng cuối gian điện.",
+          "from": 55,
+          "to": 129
+        },
+        {
+          "text": "Mít cầm gậy quay livestream cho bố,",
+          "from": 129,
+          "to": 206
+        },
+        {
+          "text": "đêm nào cũng thế.",
+          "from": 206,
+          "to": 249
+        }
+      ],
+      "audio": "audio/s36.wav",
+      "audioFrom": 24
+    },
+    {
+      "durationInFrames": 226,
+      "chunks": [
+        {
+          "text": "Năm triệu của khách Kiến An,",
+          "from": 5,
+          "to": 66
+        },
+        {
+          "text": "anh Cường rút tiền mặt,",
+          "from": 66,
+          "to": 125
+        },
+        {
+          "text": "bỏ phong bì đặt lên",
+          "from": 125,
+          "to": 160
+        },
+        {
+          "text": "mâm cho máy quay thấy.",
+          "from": 160,
+          "to": 218
+        }
+      ],
+      "audio": "audio/s37.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 195,
+      "chunks": [
+        {
+          "text": "Ông Khoát đọc sớ khách Kiến An,",
+          "from": 5,
+          "to": 71
+        },
+        {
+          "text": "vẫn câu ấy.",
+          "from": 71,
+          "to": 112
+        },
+        {
+          "text": "Tay Mít run,",
+          "from": 112,
+          "to": 152
+        },
+        {
+          "text": "khung hình cứ lắc.",
+          "from": 152,
+          "to": 187
+        }
+      ],
+      "audio": "audio/s38.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 299,
+      "chunks": [
+        {
+          "text": "Anh Cường khai khăn,",
+          "from": 5,
+          "to": 51
+        },
+        {
+          "text": "áo lam,",
+          "from": 51,
+          "to": 71
+        },
+        {
+          "text": "khăn xếp lam,",
+          "from": 71,
+          "to": 106
+        },
+        {
+          "text": "ban lộc,",
+          "from": 106,
+          "to": 127
+        },
+        {
+          "text": "cười đúng chỗ như mười bốn lần trước.",
+          "from": 127,
+          "to": 202
+        },
+        {
+          "text": "Rồi rít một hơi thuốc,",
+          "from": 202,
+          "to": 257
+        },
+        {
+          "text": "cắm lên ban.",
+          "from": 257,
+          "to": 291
+        }
+      ],
+      "audio": "audio/s39.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 225,
+      "chunks": [
+        {
+          "text": "Lần này điếu thuốc không tắt.",
+          "from": 5,
+          "to": 64
+        },
+        {
+          "text": "Nó cháy đỏ,",
+          "from": 64,
+          "to": 102
+        },
+        {
+          "text": "tàn dài mà không rơi,",
+          "from": 102,
+          "to": 154
+        },
+        {
+          "text": "cháy đến tận đầu lọc.",
+          "from": 154,
+          "to": 217
+        }
+      ],
+      "audio": "audio/s40.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 100,
+      "chunks": [
+        {
+          "text": "Ông Khoát thấy trước tiên,",
+          "from": 5,
+          "to": 52
+        },
+        {
+          "text": "đổi điệu đàn.",
+          "from": 52,
+          "to": 92
+        }
+      ],
+      "audio": "audio/s41.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 133,
+      "chunks": [
+        {
+          "text": "Người trên sập ngồi thẳng lên.",
+          "from": 5,
+          "to": 52
+        },
+        {
+          "text": "Không cười,",
+          "from": 52,
+          "to": 85
+        },
+        {
+          "text": "không nhìn máy quay nữa.",
+          "from": 85,
+          "to": 125
+        }
+      ],
+      "audio": "audio/s42.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 198,
+      "chunks": [
+        {
+          "text": "Bốn mươi năm ôm đàn,",
+          "from": 5,
+          "to": 52
+        },
+        {
+          "text": "ông Khoát biết thế nào là ngự thật.",
+          "from": 52,
+          "to": 120
+        },
+        {
+          "text": "Ông hát mà nước mắt chảy.",
+          "from": 120,
+          "to": 190
+        }
+      ],
+      "audio": "audio/s43.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 158,
+      "chunks": [
+        {
+          "text": "Năm triệu này,",
+          "from": 12,
+          "to": 60
+        },
+        {
+          "text": "ta không nhận.",
+          "from": 60,
+          "to": 150
+        }
+      ],
+      "audio": "audio/s44.wav",
+      "audioFrom": 12
+    },
+    {
+      "durationInFrames": 132,
+      "chunks": [
+        {
+          "text": "Một đệ tử bò lên nhắc,",
+          "from": 5,
+          "to": 55
+        },
+        {
+          "text": "lễ khách đặt trước rồi ạ.",
+          "from": 55,
+          "to": 124
+        }
+      ],
+      "audio": "audio/s45.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 169,
+      "chunks": [
+        {
+          "text": "Ông cầm phong bì lên,",
+          "from": 5,
+          "to": 51
+        },
+        {
+          "text": "quay sang,",
+          "from": 51,
+          "to": 84
+        },
+        {
+          "text": "đặt vào tay con bé đang cầm máy.",
+          "from": 84,
+          "to": 161
+        }
+      ],
+      "audio": "audio/s46.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 176,
+      "chunks": [
+        {
+          "text": "Tiền mẹ con nhịn mà để.",
+          "from": 5,
+          "to": 97
+        },
+        {
+          "text": "Mang về cho mẹ.",
+          "from": 97,
+          "to": 168
+        }
+      ],
+      "audio": "audio/s47.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 75,
+      "chunks": [
+        {
+          "text": "Rồi giá thăng.",
+          "from": 5,
+          "to": 37
+        }
+      ],
+      "audio": "audio/s48.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 165,
+      "chunks": [
+        {
+          "text": "Bố ơi…",
+          "from": 12,
+          "to": 26
+        },
+        {
+          "text": "khách Kiến An là mẹ con!",
+          "from": 26,
+          "to": 74
+        },
+        {
+          "text": "Con chuyển cho mẹ,",
+          "from": 74,
+          "to": 117
+        },
+        {
+          "text": "mười lăm lần rồi!",
+          "from": 117,
+          "to": 157
+        }
+      ],
+      "audio": "audio/s49.wav",
+      "audioFrom": 12
+    },
+    {
+      "durationInFrames": 159,
+      "chunks": [
+        {
+          "text": "Anh Cường tỉnh lại,",
+          "from": 5,
+          "to": 41
+        },
+        {
+          "text": "áo ướt như dầm mưa,",
+          "from": 41,
+          "to": 94
+        },
+        {
+          "text": "không nhớ mình vừa nói gì.",
+          "from": 94,
+          "to": 151
+        }
+      ],
+      "audio": "audio/s50.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 214,
+      "chunks": [
+        {
+          "text": "Con bé dí điện thoại vào tay bố.",
+          "from": 5,
+          "to": 65
+        },
+        {
+          "text": "Mười lăm dòng chuyển khoản,",
+          "from": 65,
+          "to": 119
+        },
+        {
+          "text": "tên người chuyển là Nguyễn Thị Yến.",
+          "from": 119,
+          "to": 206
+        }
+      ],
+      "audio": "audio/s51.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 239,
+      "chunks": [
+        {
+          "text": "Mười lăm tháng,",
+          "from": 5,
+          "to": 43
+        },
+        {
+          "text": "anh chỉ đọc dòng cộng năm triệu.",
+          "from": 43,
+          "to": 117
+        },
+        {
+          "text": "Dòng tên ngay bên dưới,",
+          "from": 117,
+          "to": 161
+        },
+        {
+          "text": "anh chưa đọc lần nào.",
+          "from": 161,
+          "to": 213
+        }
+      ],
+      "audio": "audio/s52.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 95,
+      "chunks": [
+        {
+          "text": "Bác…",
+          "from": 5,
+          "to": 21
+        },
+        {
+          "text": "vừa rồi…",
+          "from": 21,
+          "to": 31
+        },
+        {
+          "text": "là thật hả bác?",
+          "from": 31,
+          "to": 87
+        }
+      ],
+      "audio": "audio/s53.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 193,
+      "chunks": [
+        {
+          "text": "Thật.",
+          "from": 5,
+          "to": 30
+        },
+        {
+          "text": "Câu sớ ấy tôi đọc mười lăm lần,",
+          "from": 30,
+          "to": 119
+        },
+        {
+          "text": "chú không nghe.",
+          "from": 119,
+          "to": 155
+        },
+        {
+          "text": "Ông nghe.",
+          "from": 155,
+          "to": 185
+        }
+      ],
+      "audio": "audio/s54.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 225,
+      "chunks": [
+        {
+          "text": "Anh bán giá Ông năm triệu.",
+          "from": 5,
+          "to": 71
+        },
+        {
+          "text": "Vợ anh mua mười lăm lần,",
+          "from": 71,
+          "to": 144
+        },
+        {
+          "text": "chỉ xin Ông về cho anh biết.",
+          "from": 144,
+          "to": 217
+        }
+      ],
+      "audio": "audio/s55.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 158,
+      "chunks": [
+        {
+          "text": "Ông về rồi đấy.",
+          "from": 5,
+          "to": 51
+        },
+        {
+          "text": "Mà Ông có lấy đồng nào đâu.",
+          "from": 51,
+          "to": 126
+        }
+      ],
+      "audio": "audio/s56.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 260,
+      "chunks": [
+        {
+          "text": "Anh Cường chạy ra chợ,",
+          "from": 24,
+          "to": 72
+        },
+        {
+          "text": "áo lam chưa cởi.",
+          "from": 72,
+          "to": 114
+        },
+        {
+          "text": "Chị Yến vẫn ngồi ở quán,",
+          "from": 114,
+          "to": 174
+        },
+        {
+          "text": "điện thoại trên bàn vẫn phát cái mái điện.",
+          "from": 174,
+          "to": 252
+        }
+      ],
+      "audio": "audio/s57.wav",
+      "audioFrom": 24
+    },
+    {
+      "durationInFrames": 100,
+      "chunks": [
+        {
+          "text": "Anh đặt phong bì xuống,",
+          "from": 5,
+          "to": 47
+        },
+        {
+          "text": "không nói được câu nào.",
+          "from": 47,
+          "to": 92
+        }
+      ],
+      "audio": "audio/s58.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 110,
+      "chunks": [
+        {
+          "text": "Anh biết thật là thế nào rồi chứ.",
+          "from": 5,
+          "to": 78
+        }
+      ],
+      "audio": "audio/s59.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 171,
+      "chunks": [
+        {
+          "text": "Đoạn livestream ấy gần năm nghìn người xem.",
+          "from": 5,
+          "to": 82
+        },
+        {
+          "text": "Sáng hôm sau,",
+          "from": 82,
+          "to": 115
+        },
+        {
+          "text": "khách kéo đến đòi tiền.",
+          "from": 115,
+          "to": 163
+        }
+      ],
+      "audio": "audio/s60.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 139,
+      "chunks": [
+        {
+          "text": "Anh gỡ bảng thực đơn,",
+          "from": 5,
+          "to": 42
+        },
+        {
+          "text": "bán loa,",
+          "from": 42,
+          "to": 61
+        },
+        {
+          "text": "bán máy quay,",
+          "from": 61,
+          "to": 88
+        },
+        {
+          "text": "trả dần từng người.",
+          "from": 88,
+          "to": 131
+        }
+      ],
+      "audio": "audio/s61.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 196,
+      "chunks": [
+        {
+          "text": "Năm triệu trong phong bì,",
+          "from": 5,
+          "to": 47
+        },
+        {
+          "text": "chị Yến đem đóng học cho Mít.",
+          "from": 47,
+          "to": 111
+        },
+        {
+          "text": "Bảy mươi triệu trước đó thì không về.",
+          "from": 111,
+          "to": 188
+        }
+      ],
+      "audio": "audio/s62.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 177,
+      "chunks": [
+        {
+          "text": "Anh lên Bảo Hà tạ lỗi,",
+          "from": 5,
+          "to": 61
+        },
+        {
+          "text": "không mang mâm,",
+          "from": 61,
+          "to": 104
+        },
+        {
+          "text": "chỉ quỳ ở bậc đá dưới cùng.",
+          "from": 104,
+          "to": 169
+        }
+      ],
+      "audio": "audio/s63.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 261,
+      "chunks": [
+        {
+          "text": "Rồi anh xin vào lại xưởng tàu,",
+          "from": 5,
+          "to": 69
+        },
+        {
+          "text": "làm thợ hàn ca đêm,",
+          "from": 69,
+          "to": 117
+        },
+        {
+          "text": "không hầu nữa.",
+          "from": 117,
+          "to": 166
+        },
+        {
+          "text": "Ông cũng không về thêm lần nào.",
+          "from": 166,
+          "to": 235
+        }
+      ],
+      "audio": "audio/s64.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 146,
+      "chunks": [
+        {
+          "text": "Lần sau tôi ghé quán,",
+          "from": 5,
+          "to": 55
+        },
+        {
+          "text": "thấy anh Cường ngồi rửa bát sau ca đêm.",
+          "from": 55,
+          "to": 138
+        }
+      ],
+      "audio": "audio/s65.wav",
+      "audioFrom": 5
+    },
+    {
+      "durationInFrames": 384,
+      "chunks": [
+        {
+          "text": "Chị Yến bảo,",
+          "from": 24,
+          "to": 48
+        },
+        {
+          "text": "anh nợ chị mười bốn lần năm triệu,",
+          "from": 48,
+          "to": 124
+        },
+        {
+          "text": "trả bằng bát cũng được.",
+          "from": 124,
+          "to": 174
+        },
+        {
+          "text": "Cái hộp sắt lại đầy dần,",
+          "from": 174,
+          "to": 238
+        },
+        {
+          "text": "lần này là tiền học của Mít thật.",
+          "from": 238,
+          "to": 310
+        }
+      ],
+      "audio": "audio/s66.wav",
+      "audioFrom": 24
+    },
+    {
+      "durationInFrames": 523,
+      "chunks": [
+        {
+          "text": "Lời dặn của bà Mến:",
+          "from": 5,
+          "to": 53
+        },
+        {
+          "text": "Thánh về là ơn,",
+          "from": 53,
+          "to": 75
+        },
+        {
+          "text": "không ai đặt trước được,",
+          "from": 75,
+          "to": 126
+        },
+        {
+          "text": "càng không ai bán được.",
+          "from": 126,
+          "to": 160
+        },
+        {
+          "text": "Nhà bạn có ai từng lặng lẽ bỏ tiền,",
+          "from": 160,
+          "to": 243
+        },
+        {
+          "text": "bỏ công,",
+          "from": 243,
+          "to": 262
+        },
+        {
+          "text": "chỉ mong người thân quay lại đường ngay không?",
+          "from": 262,
+          "to": 372
+        },
+        {
+          "text": "Kể cho bà Mến nghe dưới bình luận nhé.",
+          "from": 372,
+          "to": 440
+        }
+      ],
+      "audio": "audio/s67.wav",
+      "audioFrom": 5
+    }
+  ]
+}

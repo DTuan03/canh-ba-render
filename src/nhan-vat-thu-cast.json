@@ -1,0 +1,297 @@
+{
+ "cast": {
+  "duyen": {
+   "style": "v2",
+   "base": "youngWoman",
+   "hair": "long",
+   "hairColor": "#1E1618",
+   "skin": "#E8C4A4",
+   "shirt": "#C8B49A",
+   "collar": "len",
+   "pants": "#3E4A66",
+   "feet": "shoe"
+  },
+  "duyenCN": {
+   "style": "v2",
+   "base": "youngWoman",
+   "hair": "bun",
+   "hairColor": "#1E1618",
+   "skin": "#E8C4A4",
+   "shirt": "#4A7AA8",
+   "collar": "soMi",
+   "pants": "#3E4A66",
+   "feet": "shoe"
+  },
+  "duyenNay": {
+   "style": "v2",
+   "base": "mother",
+   "hair": "bun",
+   "hairColor": "#1E1618",
+   "skin": "#E2BC9C",
+   "headwear": null,
+   "shirt": "#5A4E6A",
+   "collar": "len",
+   "pants": "#2E2A33",
+   "feet": "shoe",
+   "prop": "none"
+  },
+  "duyenNayHuong": {
+   "style": "v2",
+   "base": "mother",
+   "hair": "bun",
+   "hairColor": "#1E1618",
+   "skin": "#E2BC9C",
+   "headwear": null,
+   "shirt": "#5A4E6A",
+   "collar": "len",
+   "pants": "#2E2A33",
+   "feet": "shoe",
+   "prop": "incense"
+  },
+  "beDuyen": {
+   "style": "v2",
+   "base": "girl",
+   "child": true,
+   "hair": "short",
+   "hairColor": "#1E1618",
+   "skin": "#E8C4A4",
+   "shirt": "#E8A0A8",
+   "pants": "#2E2A33",
+   "wet": true,
+   "feet": "bare"
+  },
+  "quang": {
+   "style": "v2",
+   "base": "youngMan",
+   "hair": "short",
+   "hairColor": "#1A1618",
+   "build": "thin",
+   "skin": "#C8946E",
+   "shirt": "#2F5D8A",
+   "collar": "soMi",
+   "pants": "#2E3440",
+   "feet": "shoe",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-assistant-1",
+    "prompt": "Anh thợ điện 31 tuổi ở quê, hiền, ít nói, giọng trầm, nói nhỏ, ngập ngừng, như đang giấu điều gì, xấu hổ; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A gentle, ashamed 31-year-old Vietnamese village electrician, quiet and hesitant",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.6
+   }
+  },
+  "quangAo": {
+   "style": "v2",
+   "base": "youngMan",
+   "hair": "short",
+   "hairColor": "#1A1618",
+   "build": "thin",
+   "skin": "#C8946E",
+   "shirt": "#4A4A54",
+   "collar": "len",
+   "pants": "#2E3440",
+   "feet": "shoe",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-assistant-1",
+    "prompt": "Anh thợ điện 31 tuổi ở quê, hiền, ít nói, giọng trầm, nói nhỏ, ngập ngừng, như đang giấu điều gì, xấu hổ; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A gentle, ashamed 31-year-old Vietnamese village electrician, quiet and hesitant",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.6
+   }
+  },
+  "baHoa": {
+   "style": "v2",
+   "base": "grandma",
+   "hair": "greyBun",
+   "hairColor": "#8A8682",
+   "build": "thin",
+   "wrinkles": true,
+   "skin": "#C89470",
+   "shirt": "#7A5238",
+   "collar": "baBa",
+   "pants": "#2E2A33",
+   "prop": "none",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-training-4",
+    "prompt": "Bà mẹ chồng nông thôn gần 60 tuổi, trồng rau bãi, giọng già, chắc, hơi khàn, nói chậm, thương con một mực, cố chấp mà không ác, lúc kể chuyện thì đều đều như các cụ; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A stubborn but loving 58-year-old Vietnamese countryside mother-in-law, slow and firm",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.5
+   }
+  },
+  "baHoaHoa": {
+   "style": "v2",
+   "base": "grandma",
+   "hair": "greyBun",
+   "hairColor": "#8A8682",
+   "build": "thin",
+   "wrinkles": true,
+   "skin": "#C89470",
+   "shirt": "#7A5238",
+   "collar": "baBa",
+   "pants": "#2E2A33",
+   "prop": "basket",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-training-4",
+    "prompt": "Bà mẹ chồng nông thôn gần 60 tuổi, trồng rau bãi, giọng già, chắc, hơi khàn, nói chậm, thương con một mực, cố chấp mà không ác, lúc kể chuyện thì đều đều như các cụ; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A stubborn but loving 58-year-old Vietnamese countryside mother-in-law, slow and firm",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.5
+   }
+  },
+  "baHoaAo": {
+   "style": "v2",
+   "base": "grandma",
+   "hair": "greyBun",
+   "hairColor": "#8A8682",
+   "build": "thin",
+   "wrinkles": true,
+   "skin": "#C89470",
+   "shirt": "#5A4A44",
+   "collar": "len",
+   "pants": "#2E2A33",
+   "prop": "none",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-training-4",
+    "prompt": "Bà mẹ chồng nông thôn gần 60 tuổi, trồng rau bãi, giọng già, chắc, hơi khàn, nói chậm, thương con một mực, cố chấp mà không ác, lúc kể chuyện thì đều đều như các cụ; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A stubborn but loving 58-year-old Vietnamese countryside mother-in-law, slow and firm",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.5
+   }
+  },
+  "baHoaGia": {
+   "style": "v2",
+   "base": "grandma",
+   "hair": "greyBun",
+   "hairColor": "#C8C4C0",
+   "build": "thin",
+   "wrinkles": true,
+   "hunch": true,
+   "skin": "#C89470",
+   "shirt": "#7A5238",
+   "collar": "baBa",
+   "pants": "#2E2A33",
+   "prop": "none"
+  },
+  "baHoaGiaHoa": {
+   "style": "v2",
+   "base": "grandma",
+   "hair": "greyBun",
+   "hairColor": "#C8C4C0",
+   "build": "thin",
+   "wrinkles": true,
+   "hunch": true,
+   "skin": "#C89470",
+   "shirt": "#7A5238",
+   "collar": "baBa",
+   "pants": "#2E2A33",
+   "prop": "basket"
+  },
+  "coTuyet": {
+   "style": "v2",
+   "base": "mother",
+   "hair": "bun",
+   "hairColor": "#2A2224",
+   "build": "thin",
+   "skin": "#DDB494",
+   "headwear": null,
+   "shirt": "#B89A72",
+   "robe": "#B89A72",
+   "collar": "the",
+   "pants": "#2E2A33",
+   "prop": "none",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-training-3",
+    "prompt": "Bà thủ nhang đền Mẫu khoảng 55 tuổi, thanh đồng lâu năm, giọng đều, không to mà rất rõ, điềm tĩnh, nghiêm, nói ít, thẳng thắn, ấm; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A calm, firm 55-year-old Vietnamese temple keeper, few words, clear and kind",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.4
+   }
+  },
+  "meDe": {
+   "style": "v2",
+   "base": "mother",
+   "hair": "short",
+   "skin": "#D4A684",
+   "shirt": "#6A6A62",
+   "collar": "canh",
+   "pants": "#2E2A33",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-tutor-3",
+    "prompt": "Người mẹ nông thôn gần 60 tuổi nói qua điện thoại, giọng mệt, thở dài, cam chịu; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A tired Vietnamese countryside mother on the phone, sighing",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.6
+   }
+  },
+  "baHo": {
+   "style": "v2",
+   "base": "villagerB",
+   "build": "stout",
+   "skin": "#D8AA84",
+   "shirt": "#7A3A4A",
+   "collar": "baBa",
+   "headwear": "khanVan",
+   "hatColor": "#2A2224",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-csagent-4",
+    "prompt": "Bà cô trong họ ở quê ngoài 50 tuổi, nói to, oang oang, vô tâm, hơi chua; giọng Bắc vùng ven Hà Nội (Thường Tín), phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam hay miền Trung. A loud, tactless middle-aged Vietnamese village aunt",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.9
+   }
+  },
+  "cungVan": {
+   "style": "v2",
+   "base": "master",
+   "build": "thin",
+   "hairColor": "#8A8682",
+   "skin": "#C8A080",
+   "shirt": "#1E1C22",
+   "robe": "#1E1C22",
+   "collar": "the",
+   "pants": "#2A2424",
+   "beard": "#9A9690",
+   "belt": "#5A4A3A",
+   "prop": "dan"
+  },
+  "nguoiVot": {
+   "style": "v2",
+   "base": "villagerA",
+   "skin": "#B8845E",
+   "shirt": "#5E5446",
+   "collar": "canh",
+   "pants": "#4A4440",
+   "hair": "short",
+   "wet": true
+  },
+  "dan2": {
+   "style": "v2",
+   "base": "villagerB",
+   "skin": "#D8AA84",
+   "build": "stout",
+   "shirt": "#6A4E5A",
+   "collar": "baBa",
+   "headwear": "khanVan"
+  },
+  "dan4": {
+   "style": "v2",
+   "base": "grandpa",
+   "skin": "#C8A080",
+   "wrinkles": true,
+   "shirt": "#2E2A30",
+   "robe": "#2E2A30",
+   "collar": "the"
+  },
+  "beCon": {
+   "style": "v2",
+   "base": "girl",
+   "child": true,
+   "hair": "short",
+   "hairColor": "#1E1618",
+   "skin": "#F0D0B4",
+   "shirt": "#F2C8D4",
+   "pants": "#6A7AA8",
+   "feet": "shoe"
+  }
+ }
+}

@@ -1,0 +1,1248 @@
+{
+ "title": "Điện nhận đặt giá trước: muốn Ông Bảy về thì năm triệu",
+ "brand": [
+  "CANH",
+  "BA"
+ ],
+ "music": "eerie",
+ "voice": {
+  "provider": "gemini",
+  "name": "vi-vn-concierge-2",
+  "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+  "model": "gemini-3.8-flash-tts"
+ },
+ "pace": {
+  "narration": 3.8,
+  "dialogue": 4.0
+ },
+ "clarity": true,
+ "cast": {
+  "baMen": {
+   "base": "grandma",
+   "wrinkles": true,
+   "hunch": false,
+   "hairColor": "#E8E4DC",
+   "headwear": "khanVan",
+   "hatColor": "#5A3A22",
+   "shirt": "#7A5234",
+   "robe": "#7A5234",
+   "trim": "#C9A25A",
+   "pants": "#3B3030",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-training-4",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.4,
+    "prompt": "Bà đồng thầy ngoài 70 tuổi, hơn năm mươi năm hầu Thánh; giọng già nhưng vững, ấm, trầm, chậm rãi, hiền mà nghiêm, nói ít, câu nào chắc câu ấy, không run, không khóc; lúc mắng thì gằn nhẹ chứ không quát; giọng Bắc chuẩn, phát âm chuẩn miền Bắc (thanh hỏi và thanh ngã rõ ràng, r d gi đọc như z, tr ch phân biệt rõ); tuyệt đối không có giọng miền Nam hay miền Trung. A calm, firm, kind 72-year-old Northern Vietnamese spirit medium elder, few words, every word weighty"
+   },
+   "prop": "none"
+  },
+  "baMenQuat": {
+   "base": "grandma",
+   "wrinkles": true,
+   "hunch": false,
+   "hairColor": "#E8E4DC",
+   "headwear": "khanVan",
+   "hatColor": "#5A3A22",
+   "shirt": "#7A5234",
+   "robe": "#7A5234",
+   "trim": "#C9A25A",
+   "pants": "#3B3030",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-training-4",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.4,
+    "prompt": "Bà đồng thầy ngoài 70 tuổi, hơn năm mươi năm hầu Thánh; giọng già nhưng vững, ấm, trầm, chậm rãi, hiền mà nghiêm, nói ít, câu nào chắc câu ấy, không run, không khóc; lúc mắng thì gằn nhẹ chứ không quát; giọng Bắc chuẩn, phát âm chuẩn miền Bắc (thanh hỏi và thanh ngã rõ ràng, r d gi đọc như z, tr ch phân biệt rõ); tuyệt đối không có giọng miền Nam hay miền Trung. A calm, firm, kind 72-year-old Northern Vietnamese spirit medium elder, few words, every word weighty"
+   },
+   "prop": "fan"
+  },
+  "cuong": {
+   "base": "youngMan",
+   "headwear": null,
+   "trim": null,
+   "robe": null,
+   "prop": "none",
+   "hunch": false,
+   "hair": "short",
+   "hairColor": "#1E181C",
+   "skin": "#D6A47E",
+   "shirt": "#34343E",
+   "pants": "#2A2A30",
+   "tap": "datGiaAoPhong",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-assistant-1",
+    "prompt": "Anh thợ hàn cũ 38 tuổi ở Hải Phòng nay mở điện hầu đồng trên mạng, giọng nam trầm vừa, bỗ bã, hay cười khẩy, nói nhanh kiểu dân buôn; lúc hoảng thì lạc giọng, run; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A brash 38-year-old Haiphong man running an online shrine business, cocky and mocking, later shaken",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.9
+   }
+  },
+  "yen": {
+   "base": "youngWoman",
+   "headwear": null,
+   "trim": null,
+   "robe": null,
+   "prop": "none",
+   "hunch": false,
+   "hair": "bun",
+   "hairColor": "#2A1E22",
+   "skin": "#EEC8A8",
+   "shirt": "#B85A48",
+   "pants": "#3A3040",
+   "tap": "datGiaTapDe",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-csagent-6",
+    "prompt": "Chị bán bánh đa cua 36 tuổi ở chợ quê Hải Phòng, giọng nữ trung, mộc, nhỏ nhẹ, cam chịu, hay ngập ngừng; lúc nói với chồng thì khẽ mà chắc; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A soft-spoken, long-suffering 36-year-old Northern Vietnamese street-food seller",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.7
+   }
+  },
+  "mit": {
+   "base": "girl",
+   "headwear": null,
+   "trim": null,
+   "robe": null,
+   "prop": "none",
+   "hunch": false,
+   "hair": "braid",
+   "hairColor": "#1F181E",
+   "skin": "#F2D2B4",
+   "shirt": "#F2C23C",
+   "pants": "#3A4A7A",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-tutor-8",
+    "prompt": "Bé gái 12 tuổi, giọng trẻ con trong, rụt rè, thương mẹ; lúc khóc thì vỡ òa, nghẹn mà vẫn rõ chữ; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A shy 12-year-old Northern Vietnamese girl who bursts into tears",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.8,
+    "pitch": 1.08
+   }
+  },
+  "khoat": {
+   "base": "grandpa",
+   "headwear": null,
+   "trim": null,
+   "robe": "#4A3628",
+   "prop": "none",
+   "hunch": false,
+   "hair": "short",
+   "hairColor": "#C8C2BE",
+   "skin": "#C99A74",
+   "shirt": "#4A3628",
+   "pants": "#2A2220",
+   "wrinkles": true,
+   "tap": "datGiaAoThe datGiaKhanDen",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-tutor-7",
+    "prompt": "Ông cung văn 68 tuổi, bốn mươi năm ôm đàn nguyệt, giọng già trầm khàn, chậm, điềm đạm, thật thà, nói ít; lúc đọc sớ thì đều giọng, ngân nhẹ; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A calm, hoarse 68-year-old Northern Vietnamese ritual musician",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 3.4,
+    "pitch": 0.94
+   }
+  },
+  "giaOng": {
+   "base": "youngMan",
+   "headwear": null,
+   "trim": "#E6F0F2",
+   "robe": "#1B7A96",
+   "prop": "none",
+   "hunch": false,
+   "hair": "short",
+   "hairColor": "#1E181C",
+   "skin": "#D6A47E",
+   "shirt": "#1B7A96",
+   "pants": "#0E4A5E",
+   "tap": "datGiaAoOng datGiaKhanOng",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-training-6",
+    "prompt": "Ông Hoàng Bảy về trên người thanh đồng nam: giọng nam trầm hẳn xuống, vang, rất chậm, rành rọt từng chữ, uy nghiêm mà hiền, không quát, không giận; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A deep, resonant, slow and gentle-but-commanding voice of a mountain-border mandarin spirit speaking through a male medium",
+    "model": "gemini-3.8-flash-tts",
+    "pace": 2.9,
+    "pitch": 0.9,
+    "echo": 0.2
+   }
+  }
+ },
+ "scenes": [
+  {
+   "bg": "datGiaDien",
+   "camera": "still",
+   "actors": [],
+   "big": "LỄ NÀY TA\nKHÔNG NHẬN",
+   "bigTop": 170,
+   "leadIn": 0.5,
+   "tail": 0.4,
+   "variant": "day noi gan",
+   "light": "none",
+   "captionTop": 1710,
+   "note": "Truyện dựng theo lời kể",
+   "line": "Năm triệu này, ta không nhận.",
+   "speaker": "giaOng",
+   "voice": {
+    "prompt": "Ông Hoàng Bảy về trên người thanh đồng nam: giọng nam trầm hẳn xuống, vang, rất chậm, rành rọt từng chữ, uy nghiêm mà hiền, không quát, không giận; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A deep, resonant, slow and gentle-but-commanding voice of a mountain-border mandarin spirit speaking through a male medium; chậm, trầm, không giận"
+   },
+   "mood": "cang"
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "still",
+   "actors": [],
+   "card": {
+    "place": "THỦY NGUYÊN · HẢI PHÒNG",
+    "text": "Năm triệu một giá Ông.\nMười lăm lần, cùng một người đặt."
+   },
+   "variant": "thucDon",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Điện ấy bán giá Thánh như quán bán món. Khách đặt vị nào, đêm ấy vị ấy về, đắt nhất là Ông Hoàng Bảy, năm triệu.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "push",
+   "actors": [],
+   "variant": "liveDien",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Có một người khách tháng nào cũng đặt Ông Bảy.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "pull",
+   "actors": [],
+   "tail": 0.5,
+   "variant": "toan xa",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Đến lần thứ mười lăm, Ông về thật, lần đầu tiên trên người ông thầy ấy. Và Ông không nhận năm triệu.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "canhBa",
+   "camera": "push",
+   "sfx": "mo3",
+   "leadIn": 2.4,
+   "actors": [],
+   "title": {
+    "name": "CANH BA",
+    "tagline": "Chuyện kể lúc canh ba",
+    "episode": "Điện nhận đặt giá trước: muốn Ông Bảy về thì năm triệu",
+    "part": "TRUYỆN ĐƠN"
+   },
+   "line": "",
+   "say": "",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "captionTop": 1500,
+   "pause": 3.6
+  },
+  {
+   "bg": "datGiaCho",
+   "camera": "panRight",
+   "actors": [],
+   "leadIn": 1.0,
+   "variant": "dem",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Hôm ấy tôi theo bà Mến về Thủy Nguyên ăn giỗ, tối ra chợ Núi Đèo ăn bánh đa cua.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "mood": "calm"
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "push",
+   "actors": [],
+   "variant": "chan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Chị chủ quán vừa chan nước vừa liếc | cái điện thoại dựng vào ống đũa. Trong máy đang có người hầu đồng.",
+   "say": "Chị chủ quán vừa chan nước vừa liếc cái điện thoại dựng vào ống đũa. Trong máy đang có người hầu đồng.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "tag": {
+    "name": "CHỊ YẾN",
+    "role": "36 tuổi, bán bánh đa cua"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "still",
+   "actors": [],
+   "variant": "yen noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Điện nhà em đấy bà ạ. Chồng em hầu. Tối nào em cũng mở.",
+   "speaker": "yen",
+   "voice": {
+    "prompt": "Chị bán bánh đa cua 36 tuổi ở chợ quê Hải Phòng, giọng nữ trung, mộc, nhỏ nhẹ, cam chịu, hay ngập ngừng; lúc nói với chồng thì khẽ mà chắc; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A soft-spoken, long-suffering 36-year-old Northern Vietnamese street-food seller; cười nhẹ, hơi ngượng"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "push",
+   "actors": [],
+   "variant": "mit",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Góc quán, con bé mười hai tuổi đang làm bài | thì cầm máy của mẹ đọc một tin nhắn, rồi chìa ra.",
+   "say": "Góc quán, con bé mười hai tuổi đang làm bài thì cầm máy của mẹ đọc một tin nhắn, rồi chìa ra.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "tag": {
+    "name": "MÍT",
+    "role": "12 tuổi, con gái chị Yến"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "still",
+   "actors": [],
+   "variant": "mit noi gan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Mẹ ơi, người ta lại nhắn hỏi. Tháng này mẹ còn không?",
+   "speaker": "mit"
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.6,
+   "variant": "up",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Chị Yến không trả lời. Chị úp cái máy xuống, múc thêm cho bà Mến một muôi cua.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCong",
+   "camera": "push",
+   "actors": [],
+   "leadIn": 1.0,
+   "variant": "dan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Chồng chị là anh Cường. Khách của điện anh phần lớn ở trên mạng.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "tag": {
+    "name": "ANH CƯỜNG",
+    "role": "38 tuổi, mở điện Phúc Cường"
+   },
+   "mood": "buon"
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "push",
+   "actors": [],
+   "variant": "mica",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Đặt giá nào thì chuyển khoản trước ba ngày, gửi sớ qua tin nhắn.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "pull",
+   "actors": [],
+   "variant": "may",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Đêm hầu, sớ đọc lên sóng, giá ấy về, khách ở nhà xem.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCong",
+   "camera": "still",
+   "actors": [],
+   "variant": "khoat noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Giá nào về là quyền các Ngài. Chú ghi giá tiền thế này, lỡ Ngài không về thì sao?",
+   "speaker": "khoat",
+   "voice": {
+    "prompt": "Ông cung văn 68 tuổi, bốn mươi năm ôm đàn nguyệt, giọng già trầm khàn, chậm, điềm đạm, thật thà, nói ít; lúc đọc sớ thì đều giọng, ngân nhẹ; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A calm, hoarse 68-year-old Northern Vietnamese ritual musician; chậm"
+   },
+   "tag": {
+    "name": "ÔNG KHOÁT",
+    "role": "68 tuổi, cung văn"
+   }
+  },
+  {
+   "bg": "datGiaCong",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.6,
+   "variant": "cuong noi gan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Bác ơi, bát bánh đa người ta còn được chọn cua. Ngài không về thì cháu về.",
+   "speaker": "cuong",
+   "voice": {
+    "prompt": "Anh thợ hàn cũ 38 tuổi ở Hải Phòng nay mở điện hầu đồng trên mạng, giọng nam trầm vừa, bỗ bã, hay cười khẩy, nói nhanh kiểu dân buôn; lúc hoảng thì lạc giọng, run; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A brash 38-year-old Haiphong man running an online shrine business, cocky and mocking, later shaken; cười mỉa"
+   }
+  },
+  {
+   "bg": "datGiaCho",
+   "variant": "vang",
+   "light": "none",
+   "captionTop": 1710,
+   "camera": "pull",
+   "actors": [],
+   "line": "Ai thấy chuyện cuốn | thì nhấn theo dõi Canh Ba nhé, | đêm nào cũng có chuyện.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "model": "gemini-3.8-flash-tts",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Warm, friendly and sincere, relaxed and unhurried, like thanking friends who stayed up late listening. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy, not salesy",
+    "rate": null,
+    "style": null,
+    "emphasis": null,
+    "pitch": null,
+    "echo": null,
+    "stability": null,
+    "similarity": null,
+    "language": null,
+    "take": null,
+    "radio": null,
+    "pace": 3.8
+   },
+   "mood": "calm",
+   "moiNgan": true
+  },
+  {
+   "bg": "datGiaXuong",
+   "camera": "push",
+   "actors": [],
+   "leadIn": 1.0,
+   "variant": "han",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Mười ba năm trước, anh Cường là thợ hàn xưởng tàu, theo hầu ở đền làng từ bé, mê nhất giá Ông Hoàng Bảy.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "mood": "buon"
+  },
+  {
+   "bg": "datGiaDenLang",
+   "camera": "pull",
+   "actors": [],
+   "variant": "cuoi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Hôm cưới, anh dắt chị ra trước ban Ông, hứa một câu.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDenLang",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.5,
+   "variant": "cuoi noi gan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Bao giờ Ông về trên anh thật, anh mới nhận tiền của ai. Chưa về thì anh chỉ đi thắp hương thôi.",
+   "speaker": "cuong",
+   "voice": {
+    "prompt": "Anh thợ hàn cũ 38 tuổi ở Hải Phòng nay mở điện hầu đồng trên mạng, giọng nam trầm vừa, bỗ bã, hay cười khẩy, nói nhanh kiểu dân buôn; lúc hoảng thì lạc giọng, run; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A brash 38-year-old Haiphong man running an online shrine business, cocky and mocking, later shaken; lúc này mới 25 tuổi, giọng trẻ hơn, thật thà, chân thành, không cười khẩy"
+   }
+  },
+  {
+   "bg": "datGiaXuong",
+   "camera": "push",
+   "actors": [],
+   "variant": "khoa",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Mười năm, Ông không về. Xưởng tàu cắt người, anh mở tiệm sửa xe, lỗ.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "still",
+   "actors": [],
+   "variant": "live",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Một đêm anh xem một ông thầy hầu trên mạng, tiền lễ chuyển vào ầm ầm. Tuần sau anh mua bộ áo lam.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "dien",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Ông Khoát kể, anh diễn giá Ông động tác nào cũng đúng lề. Chỉ có điếu thuốc.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy; hạ giọng",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "still",
+   "actors": [],
+   "variant": "thuocTat",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Đêm nào diễn giá Ông, anh rít một hơi, cắm lên ban, nó tắt ngay. Châm lại, lại tắt.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy; hạ giọng",
+    "model": "gemini-3.8-flash-tts",
+    "take": 2
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.8,
+   "variant": "khoat trai",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh không để ý. Ông Khoát thì để ý.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy; hạ giọng",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "still",
+   "actors": [],
+   "leadIn": 0.8,
+   "variant": "zalo",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Trong sổ đặt có một khách đều nhất, tên Hương, ở Kiến An. Tháng nào cũng đặt Ông Bảy, chuyển trước đúng ba ngày, chưa hỏi han gì.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "mood": "eerie"
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "push",
+   "actors": [],
+   "variant": "bank",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh Cường mở thông báo ngân hàng, đọc đúng một dòng: cộng năm triệu.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "so noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Con là Hương, ở Kiến An. Con không xin tài, không xin lộc.",
+   "speaker": "khoat",
+   "voice": {
+    "prompt": "Ông cung văn 68 tuổi, bốn mươi năm ôm đàn nguyệt, giọng già trầm khàn, chậm, điềm đạm, thật thà, nói ít; lúc đọc sớ thì đều giọng, ngân nhẹ; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A calm, hoarse 68-year-old Northern Vietnamese ritual musician; đọc sớ, đều giọng"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "shake",
+   "actors": [],
+   "variant": "rung noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Con xin Ông về trên chồng con một lần thật. Một lần thôi, cho anh ấy biết thật là thế nào.",
+   "speaker": "khoat",
+   "voice": {
+    "prompt": "Ông cung văn 68 tuổi, bốn mươi năm ôm đàn nguyệt, giọng già trầm khàn, chậm, điềm đạm, thật thà, nói ít; lúc đọc sớ thì đều giọng, ngân nhẹ; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A calm, hoarse 68-year-old Northern Vietnamese ritual musician; đọc sớ, đều giọng"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "still",
+   "actors": [],
+   "variant": "dem noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Năm triệu một tháng để nghe đọc một câu. Khách quý thế, bác nhỉ.",
+   "speaker": "cuong",
+   "voice": {
+    "prompt": "Anh thợ hàn cũ 38 tuổi ở Hải Phòng nay mở điện hầu đồng trên mạng, giọng nam trầm vừa, bỗ bã, hay cười khẩy, nói nhanh kiểu dân buôn; lúc hoảng thì lạc giọng, run; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A brash 38-year-old Haiphong man running an online shrine business, cocky and mocking, later shaken; cười khẩy",
+    "take": 2
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.8,
+   "variant": "lau",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Câu sớ ấy ông Khoát đọc mười bốn lần, y nguyên từng chữ. Anh Cường chưa nghe lấy một lần.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "push",
+   "actors": [],
+   "leadIn": 0.8,
+   "variant": "hop",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Khuya, đi qua quán lần nữa, tôi thấy chị Yến dốc cái hộp sắt lên bàn, đếm tiền lẻ.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "mood": "lang"
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "still",
+   "actors": [],
+   "variant": "hop",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Mẹ ơi, tiền học kỳ này của con đấy.",
+   "speaker": "mit",
+   "voice": {
+    "prompt": "Bé gái 12 tuổi, giọng trẻ con trong, rụt rè, thương mẹ; lúc khóc thì vỡ òa, nghẹn mà vẫn rõ chữ; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A shy 12-year-old Northern Vietnamese girl who bursts into tears; nhỏ"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "push",
+   "actors": [],
+   "variant": "hop yen noi gan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Lần này thôi. Lần cuối. Mẹ hứa.",
+   "speaker": "yen",
+   "voice": {
+    "prompt": "Chị bán bánh đa cua 36 tuổi ở chợ quê Hải Phòng, giọng nữ trung, mộc, nhỏ nhẹ, cam chịu, hay ngập ngừng; lúc nói với chồng thì khẽ mà chắc; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A soft-spoken, long-suffering 36-year-old Northern Vietnamese street-food seller; khẽ, không ngẩng lên"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "still",
+   "actors": [],
+   "tail": 0.6,
+   "variant": "cua noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Tối thứ Bảy điện nhà em có giá Ông Bảy. Bà lên xem cho em một hôm. Em… em không dám lên.",
+   "speaker": "yen",
+   "tag": {
+    "name": "BÀ MẾN",
+    "role": "đồng thầy, giữ đền ven sông Đáy"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "leadIn": 0.8,
+   "variant": "muoiLam",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Tối thứ Bảy, tôi với bà Mến đứng cuối gian điện. Mít cầm gậy quay livestream cho bố, đêm nào cũng thế.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "mood": "cang"
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "push",
+   "actors": [],
+   "variant": "phongBi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Năm triệu của khách Kiến An, anh Cường rút tiền mặt, bỏ phong bì đặt lên mâm cho máy quay thấy.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "still",
+   "actors": [],
+   "variant": "quay",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Ông Khoát đọc sớ khách Kiến An, vẫn câu ấy. Tay Mít run, khung hình cứ lắc.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "banLoc",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh Cường khai khăn, áo lam, khăn xếp lam, ban lộc, cười đúng chỗ như mười bốn lần trước. Rồi rít một hơi thuốc, cắm lên ban.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "push",
+   "actors": [],
+   "sfx": "heartbeat",
+   "sfxAt": "start",
+   "variant": "thuocChay",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Lần này điếu thuốc không tắt. Nó cháy đỏ, tàn dài mà không rơi, cháy đến tận đầu lọc.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy; chậm",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "khoat doi trai",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Ông Khoát thấy trước tiên, đổi điệu đàn.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy; chậm",
+    "model": "gemini-3.8-flash-tts",
+    "take": 2
+   },
+   "sfx": "danNguyet",
+   "sfxAt": "start"
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "ngoi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Người trên sập ngồi thẳng lên. Không cười, không nhìn máy quay nữa.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "still",
+   "actors": [],
+   "variant": "khoat khoc trai",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Bốn mươi năm ôm đàn, ông Khoát biết thế nào là ngự thật. Ông hát mà nước mắt chảy.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts",
+    "take": 2
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "still",
+   "actors": [],
+   "leadIn": 0.4,
+   "variant": "day lai noi tay",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Năm triệu này, ta không nhận.",
+   "speaker": "giaOng",
+   "voice": {
+    "prompt": "Ông Hoàng Bảy về trên người thanh đồng nam: giọng nam trầm hẳn xuống, vang, rất chậm, rành rọt từng chữ, uy nghiêm mà hiền, không quát, không giận; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A deep, resonant, slow and gentle-but-commanding voice of a mountain-border mandarin spirit speaking through a male medium; chậm, trầm"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "nhac",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Một đệ tử bò lên nhắc, lễ khách đặt trước rồi ạ.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "still",
+   "actors": [],
+   "variant": "trao",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Ông cầm phong bì lên, quay sang, đặt vào tay con bé đang cầm máy.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "trao noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Tiền mẹ con nhịn mà để. Mang về cho mẹ.",
+   "speaker": "giaOng",
+   "voice": {
+    "prompt": "Ông Hoàng Bảy về trên người thanh đồng nam: giọng nam trầm hẳn xuống, vang, rất chậm, rành rọt từng chữ, uy nghiêm mà hiền, không quát, không giận; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A deep, resonant, slow and gentle-but-commanding voice of a mountain-border mandarin spirit speaking through a male medium; hiền"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "pull",
+   "actors": [],
+   "tail": 1.0,
+   "variant": "thang",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Rồi giá thăng.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "shake",
+   "actors": [],
+   "leadIn": 0.4,
+   "variant": "mit noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Bố ơi… khách Kiến An là mẹ con! Con chuyển cho mẹ, mười lăm lần rồi!",
+   "speaker": "mit",
+   "voice": {
+    "prompt": "Bé gái 12 tuổi, giọng trẻ con trong, rụt rè, thương mẹ; lúc khóc thì vỡ òa, nghẹn mà vẫn rõ chữ; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A shy 12-year-old Northern Vietnamese girl who bursts into tears; vỡ òa"
+   },
+   "mood": "cang"
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "tinh",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh Cường tỉnh lại, áo ướt như dầm mưa, không nhớ mình vừa nói gì.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "still",
+   "actors": [],
+   "variant": "chuyenKhoan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Con bé dí điện thoại vào tay bố. Mười lăm dòng chuyển khoản, tên người chuyển là Nguyễn Thị Yến.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.6,
+   "variant": "doc",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Mười lăm tháng, anh chỉ đọc dòng cộng năm triệu. Dòng tên ngay bên dưới, anh chưa đọc lần nào.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "still",
+   "actors": [],
+   "variant": "hoi noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Bác… vừa rồi… là thật hả bác?",
+   "speaker": "cuong",
+   "voice": {
+    "prompt": "Anh thợ hàn cũ 38 tuổi ở Hải Phòng nay mở điện hầu đồng trên mạng, giọng nam trầm vừa, bỗ bã, hay cười khẩy, nói nhanh kiểu dân buôn; lúc hoảng thì lạc giọng, run; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A brash 38-year-old Haiphong man running an online shrine business, cocky and mocking, later shaken; lạc giọng",
+    "take": 2
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "variant": "dap noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Thật. Câu sớ ấy tôi đọc mười lăm lần, chú không nghe. Ông nghe.",
+   "speaker": "khoat"
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "still",
+   "actors": [],
+   "variant": "men noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh bán giá Ông năm triệu. Vợ anh mua mười lăm lần, chỉ xin Ông về cho anh biết.",
+   "speaker": "baMen",
+   "voice": {
+    "prompt": "Bà đồng thầy ngoài 70 tuổi, hơn năm mươi năm hầu Thánh; giọng già nhưng vững, ấm, trầm, chậm rãi, hiền mà nghiêm, nói ít, câu nào chắc câu ấy, không run, không khóc; lúc mắng thì gằn nhẹ chứ không quát; giọng Bắc chuẩn, phát âm chuẩn miền Bắc (thanh hỏi và thanh ngã rõ ràng, r d gi đọc như z, tr ch phân biệt rõ); tuyệt đối không có giọng miền Nam hay miền Trung. A calm, firm, kind 72-year-old Northern Vietnamese spirit medium elder, few words, every word weighty; chậm, rõ"
+   }
+  },
+  {
+   "bg": "datGiaDien",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.8,
+   "variant": "men noi gan",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Ông về rồi đấy. Mà Ông có lấy đồng nào đâu.",
+   "speaker": "baMen",
+   "voice": {
+    "prompt": "Bà đồng thầy ngoài 70 tuổi, hơn năm mươi năm hầu Thánh; giọng già nhưng vững, ấm, trầm, chậm rãi, hiền mà nghiêm, nói ít, câu nào chắc câu ấy, không run, không khóc; lúc mắng thì gằn nhẹ chứ không quát; giọng Bắc chuẩn, phát âm chuẩn miền Bắc (thanh hỏi và thanh ngã rõ ràng, r d gi đọc như z, tr ch phân biệt rõ); tuyệt đối không có giọng miền Nam hay miền Trung. A calm, firm, kind 72-year-old Northern Vietnamese spirit medium elder, few words, every word weighty; chậm, rõ"
+   }
+  },
+  {
+   "bg": "datGiaCho",
+   "camera": "still",
+   "actors": [],
+   "leadIn": 0.8,
+   "variant": "chay",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh Cường chạy ra chợ, áo lam chưa cởi. Chị Yến vẫn ngồi ở quán, điện thoại trên bàn vẫn phát cái mái điện.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "mood": "buon"
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "push",
+   "actors": [],
+   "variant": "dat",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh đặt phong bì xuống, không nói được câu nào.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "still",
+   "actors": [],
+   "tail": 0.8,
+   "variant": "tra yen noi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh biết thật là thế nào rồi chứ.",
+   "speaker": "yen",
+   "voice": {
+    "prompt": "Chị bán bánh đa cua 36 tuổi ở chợ quê Hải Phòng, giọng nữ trung, mộc, nhỏ nhẹ, cam chịu, hay ngập ngừng; lúc nói với chồng thì khẽ mà chắc; giọng Bắc, phát âm chuẩn giọng Bắc (thanh hỏi, thanh ngã rõ, r d gi đọc như z, tr ch phân biệt rõ), rõ từng chữ; tuyệt đối không giọng miền Nam. A soft-spoken, long-suffering 36-year-old Northern Vietnamese street-food seller; khẽ"
+   }
+  },
+  {
+   "bg": "datGiaCong",
+   "camera": "push",
+   "actors": [],
+   "variant": "doi",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Đoạn livestream ấy gần năm nghìn người xem. Sáng hôm sau, khách kéo đến đòi tiền.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCong",
+   "camera": "still",
+   "actors": [],
+   "variant": "be",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh gỡ bảng thực đơn, bán loa, bán máy quay, trả dần từng người.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaCan",
+   "camera": "push",
+   "actors": [],
+   "variant": "bienLai",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Năm triệu trong phong bì, chị Yến đem đóng học cho Mít. Bảy mươi triệu trước đó thì không về.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaBaoHa",
+   "camera": "pull",
+   "actors": [],
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Anh lên Bảo Hà tạ lỗi, không mang mâm, chỉ quỳ ở bậc đá dưới cùng.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaXuong",
+   "camera": "push",
+   "actors": [],
+   "tail": 0.6,
+   "variant": "dem",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Rồi anh xin vào lại xưởng tàu, làm thợ hàn ca đêm, không hầu nữa. Ông cũng không về thêm lần nào.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "push",
+   "actors": [],
+   "variant": "rua",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Lần sau tôi ghé quán, thấy anh Cường ngồi rửa bát sau ca đêm.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  },
+  {
+   "bg": "datGiaQuan",
+   "camera": "pull",
+   "actors": [],
+   "variant": "sang",
+   "light": "none",
+   "captionTop": 1710,
+   "line": "Chị Yến bảo, anh nợ chị mười bốn lần năm triệu, trả bằng bát cũng được. Cái hộp sắt lại đầy dần, lần này là tiền học của Mít thật.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   },
+   "sfx": "ga",
+   "sfxAt": "last",
+   "title": {
+    "name": "CANH BA",
+    "tagline": "Chuyện kể lúc canh ba"
+   },
+   "leadIn": 0.8,
+   "tail": 2.2
+  },
+  {
+   "bg": "paper",
+   "camera": "still",
+   "captionTop": 1620,
+   "actors": [
+    {
+     "who": "baMenQuat",
+     "x": 0.5,
+     "size": 560,
+     "expression": "happy",
+     "pose": "point",
+     "y": 1640
+    }
+   ],
+   "end": {
+    "title": "LỜI DẶN CỦA BÀ MẾN",
+    "lesson": "Thánh về là ơn, không ai đặt trước được, càng không ai bán được.",
+    "sub": "Nhà bạn có ai từng lặng lẽ bỏ tiền, bỏ công, chỉ mong người thân quay lại đường ngay không?",
+    "button": "KỂ CHO BÀ MẾN NGHE 👇"
+   },
+   "line": "Lời dặn của bà Mến: Thánh về là ơn, không ai đặt trước được, càng không ai bán được. Nhà bạn có ai từng lặng lẽ bỏ tiền, bỏ công, chỉ mong người thân quay lại đường ngay không? Kể cho bà Mến nghe dưới bình luận nhé.",
+   "voice": {
+    "provider": "gemini",
+    "name": "vi-vn-concierge-2",
+    "prompt": "Popular Vietnamese spiritual-story narrator on YouTube, a man around 35. Lively and highly expressive: wide rising-and-falling intonation, punchy emphasis on key words and numbers, short dramatic pauses, confident and gripping, like telling a shocking true story to friends. Natural Northern Vietnamese (Hanoi) accent, every word crisp and easy to understand, clear voice, not boomy",
+    "model": "gemini-3.8-flash-tts"
+   }
+  }
+ ],
+ "musicVol": 0.85,
+ "cover": {
+  "bg": "datGiaDien",
+  "variant": "bia",
+  "label": "CHUYỆN KỂ LÚC CANH BA",
+  "title": "Muốn Ông Bảy về\nthì năm triệu",
+  "hook": "MƯỜI LĂM LẦN, MỘT NGƯỜI ĐẶT",
+  "bo": "duoi"
+ }
+}

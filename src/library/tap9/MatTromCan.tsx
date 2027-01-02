@@ -1,0 +1,52 @@
+import React from "react";
+import { useCurrentFrame } from "remotion";
+import type { BgTap } from "./kieu";
+import { BanOng } from "./MatTromDen";
+import { Bai, CayGao, ChumDen, ChuVo, GheDo, len, LN, Oi, P, Quang, R, r01, TrauDong, Troi, useHas, useUid, vach } from "./MatTromChung";
+
+/* ẢNH CẬN tập mat-trom-hoi-den (matTromCan, variant = món). Mọi cận có mặt nền và ánh sáng có nguồn. */
+const DA_BONG = "#B9845E", DA_TUAT = "#C99A70";
+/** bàn tay nhìn từ trên (gốc = cổ tay), ngón hướng theo r; ngua = ngửa lòng bàn tay */
+const Tay: React.FC<{ x: number; y: number; r?: number; s?: number; da?: string; ao?: string; ngua?: boolean; kum?: boolean }> = ({ x, y, r = 0, s = 1, da = DA_BONG, ao = "#8C7C58", ngua, kum }) => <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`} strokeLinejoin="round"><P d="M-62 300 L-52 0 H52 L62 300Z" f={ao} w={6} />
+  {ngua ? <g><P d="M-56 0 Q-74 -70 -60 -130 Q0 -160 60 -130 Q74 -70 56 0Z" f={da} w={5} /><path d="M-40 -60 Q0 -40 40 -70 M-30 -100 Q0 -90 30 -104" stroke="#8A5A3A" strokeWidth={3} fill="none" opacity={0.6} />{[-44, -16, 12, 38].map((a, i) => <P key={a} d={`M${a - 10} -128 Q${a - 12} ${-190 - (i === 1 || i === 2 ? 20 : 0)} ${a} ${-196 - (i === 1 || i === 2 ? 20 : 0)} Q${a + 12} ${-190 - (i === 1 || i === 2 ? 20 : 0)} ${a + 10} -128`} f={da} w={4} />)}<P d="M56 -40 Q100 -70 92 -110 Q80 -120 70 -100 L50 -70" f={da} w={4} /></g>
+    : <P d={kum ? "M-50 0 Q-70 -60 -50 -120 Q0 -150 50 -120 Q70 -60 50 0Z" : "M-48 0 Q-60 -70 -46 -110 L-40 -200 Q-30 -214 -20 -200 L-16 -128 L-10 -226 Q0 -240 10 -226 L12 -130 L22 -214 Q32 -226 42 -212 L36 -116 Q60 -96 52 -40 L48 0Z"} f={da} w={5} />}
+  <path d="M-30 -40 Q-10 -30 10 -44" stroke="#6A4A3A" strokeWidth={2.4} fill="none" opacity={0.5} /></g>;
+
+/** trang vở kẻ ô li, các dòng chữ viết tay. dong: [số, chữ]; nhan: dòng được tô sáng */
+const TrangVo: React.FC<{ dong: [string, string][]; nhan?: number; y0?: number; s?: number }> = ({ dong, nhan = -1, y0 = 0, s = 1 }) => <g transform={`scale(${s})`}><P d="M-460 -620 L460 -640 L470 640 L-450 660Z" f="#F8F4E6" w={7} />{vach(26).map((_, i) => <path key={i} d={`M-450 ${-560 + i * 46} L462 ${-576 + i * 46}`} stroke="#B8C8E0" strokeWidth={2.4} />)}<path d="M-360 -630 V650" stroke="#E8A0A0" strokeWidth={3} />
+  {dong.map(([n, t], i) => { const y = y0 - 470 + i * 92; return <g key={i}>{i === nhan && <R x={-420} y={y - 56} w={870} h={76} f="#FFE88A" k={0} o={0.6} />}<ChuVo x={-430} y={y} s={38} c="#8A2A2A" r={-1}>{n}</ChuVo><ChuVo x={-340} y={y} s={40} w={Math.min(780, t.length * 21)} r={-1}>{t}</ChuVo></g>; })}</g>;
+
+const DONG_7: [string, string][] = [["38.", "Nhà Thoan · trâu · gốc gạo · 2tr"], ["39.", "Nhà Sửu · bông tai · khe tường · 6 trăm"], ["40.", "Nhà Lự · máy bơm · cống · 1tr"], ["41.", "Nhà Kiểm xóm Trại · Wave · bãi mía · 1tr8"]];
+const DONG_25: [string, string][] = [["35.", "Nhà Ngát · xe đạp điện · ao · 9 trăm"], ["36.", "Nhà Bảo · lợn · chuồng cũ · 2tr5"], ["37.", "Nhà Tâm · Dream · đường tàu · 1tr5"], ["38.", "Nhà Thoan · trâu · gốc gạo · 2tr"], ["39.", "Nhà Sửu · bông tai · khe tường · 6 trăm"], ["40.", "Nhà Lự · máy bơm · cống · 1tr"], ["41.", "Nhà Kiểm xóm Trại · Wave · bãi mía · 1tr8"], ["42.", "Nhà ông Bổng · xe ba bánh · bụi tre · không lễ"]];
+
+const CCan: React.FC<{ variant?: string }> = ({ variant }) => {
+  const has = useHas(variant), f = useCurrentFrame(), c1 = useUid(), c2 = useUid();
+  /* gốc gạo có con trâu buộc | khe tường có đôi bông tai lấp lánh */
+  if (has("gaoTai")) return <g><g><clipPath id={c1}><rect x={-300} y={-300} width={840} height={2600} /></clipPath><g clipPath={`url(#${c1})`}><Troi g="ngay" y={1000} mx={200} my={200} /><Bai y={1000} g="ngay" /><CayGao x={260} y={1300} s={1.3} g="ngay" />
+      <g transform="translate(320 1560)"><ellipse cx={0} cy={10} rx={200} ry={24} fill="#000" opacity={0.2} /><P d="M-170 0 Q-180 -150 -60 -170 H110 Q170 -160 180 -70 Q180 0 150 10 H-140Z" f="#4A4044" w={7} /><P d="M150 -120 Q230 -160 250 -80 Q240 -20 180 -30Z" f="#4A4044" w={6} /><P d="M200 -150 Q170 -230 110 -220 M230 -150 Q280 -220 330 -190" w={10} />{[-120, -60, 70, 130].map((a) => <path key={a} d={`M${a} 0 v80`} stroke={LN} strokeWidth={22} strokeLinecap="round" />)}<path d="M240 -100 Q300 -200 260 -360" stroke="#C8A86A" strokeWidth={6} fill="none" /></g></g></g>
+    <path d="M540 -300 V2300" stroke={LN} strokeWidth={12} />
+    <g><clipPath id={c2}><rect x={546} y={-300} width={900} height={2600} /></clipPath><g clipPath={`url(#${c2})`}><R x={540} y={-300} w={900} h={2600} f="#C8B8A0" k={0} />{vach(24).map((_, i) => <R key={i} x={540 + (i % 2) * 120 - 60 + Math.floor(i / 2) % 2 * 0} y={-200 + i * 100} w={240} h={100} f={i % 3 ? "#B8A890" : "#C8B49A"} k={5} />)}{vach(12).map((_, i) => <R key={i} x={780} y={-200 + i * 200} w={300} h={100} f="#BCA890" k={5} />)}
+      <P d="M760 900 L800 960 L790 1060 L820 1140" w={16} s="#2A2228" /><g transform={`translate(800 ${1010})`}><Quang x={0} y={0} r={160} k={0.7 + 0.2 * Math.sin(f / 5)} c="#FFE890" /><circle cx={-14} cy={-10} r={16} fill="none" stroke="#E8C040" strokeWidth={6} /><circle cx={16} cy={14} r={16} fill="none" stroke="#E8C040" strokeWidth={6} /><circle cx={-14} cy={8} r={6} fill="#FFF6C8" /><circle cx={16} cy={32} r={6} fill="#FFF6C8" /></g><Quang x={1000} y={300} r={600} k={0.6} c="#FFF2C8" /></g></g>
+    <Oi k={0.22} /></g>;
+  /* cuốn vở mở: dòng 41 vừa viết */
+  if (has("vo1")) return <g><R x={-300} y={-300} w={1680} h={2600} f="#3A2418" k={0} /><Quang x={800} y={300} r={900} k={0.8} c="#FFC870" />{vach(7).map((_, i) => <path key={i} d={`M-300 ${200 + i * 300} H1380`} stroke="#4A2E1E" strokeWidth={8} />)}<g transform="translate(540 940) rotate(-3)"><TrangVo dong={DONG_7} nhan={3} y0={120} s={1.05} /></g><g transform={`translate(${720 + Math.sin(f / 10) * 8} 1500) rotate(-30)`}><R x={-10} y={-240} w={20} h={240} f="#2A5AA8" k={4} r={6} /><P d="M-10 0 L0 30 L10 0Z" f="#E8D8B0" w={3} /></g><Tay x={860} y={1720} r={-40} s={1.5} da={DA_TUAT} ao="#4A5666" kum /><Oi k={0.35} /></g>;
+  /* bàn tay nhặt vật sáng dưới bùn */
+  if (has("bun")) return <g><R x={-300} y={-300} w={1680} h={2600} f="#6A5440" k={0} /><Quang x={300} y={200} r={900} k={0.5} c="#FFD8B0" />{vach(20).map((_, i) => <ellipse key={i} cx={r01(i, 1) * 1200 - 60} cy={r01(i, 2) * 1900} rx={90} ry={24} fill="#5A4430" opacity={0.7} />)}<ellipse cx={560} cy={1100} rx={420} ry={150} fill="#8A9AAE" opacity={0.45} stroke={LN} strokeWidth={4} />{[0, 1].map((i) => <ellipse key={i} cx={560} cy={1100} rx={120 + ((f * 2 + i * 60) % 200)} ry={40 + ((f * 2 + i * 60) % 200) / 4} fill="none" stroke="#D8E4F0" strokeWidth={3} opacity={0.6 - ((f * 2 + i * 60) % 200) / 340} />)}
+    <g transform={`translate(${560} ${1080 - len(f, 30, 70, 0, 160)})`}><Quang x={0} y={0} r={120} k={0.8} c="#FFE6A0" /><circle cx={0} cy={0} r={14} fill="#F2D490" stroke={LN} strokeWidth={3} /><path d="M-6 -4 l12 0" stroke="#FFF" strokeWidth={3} /></g><Tay x={560} y={1500 - len(f, 0, 30, -200, 0) - len(f, 30, 70, 0, 160)} r={0} s={1.7} kum={f > 30} /><Oi k={0.35} /></g>;
+  /* ĐÔI HÈO trên giá nằm chéo, chĩa ra cửa sổ nhìn xuống bãi bồi */
+  if (has("heo")) return <g><R x={-300} y={-300} w={1680} h={2600} f="#C8985A" k={0} /><Quang x={860} y={500} r={900} k={0.7} c="#FFF0C8" /><g transform="translate(300 1400) scale(1.9) translate(-300 -1100)"><BanOng x={300} y={1100} s={1} heo="lech" cuaSo g="som" /></g><Oi k={0.25} /></g>;
+  /* ghế nhựa đỏ trẻ con trong thùng xe, dưới bóng đèn */
+  if (has("ghe")) return <g><R x={-300} y={-300} w={1680} h={2600} f="#2A2018" k={0} /><Quang x={540} y={300} r={900} k={0.8} c="#FFD27A" /><P d="M-300 1100 H1380 V2300 H-300Z" f="#5E86A8" w={9} /><path d="M-300 1300 H1380 M-300 1600 H1380" stroke="#3E6A8A" strokeWidth={8} />{[[200, 1400, 90], [860, 1700, 70]].map(([a, b, r], i) => <ellipse key={i} cx={a} cy={b} rx={r} ry={r * 0.6} fill="#C8743A" opacity={0.5} />)}<P d="M-300 1100 H1380 V700 H-300Z" f="#3E6A8A" w={9} />
+    <GheDo x={540} y={1500} s={4.2} /><path d="M330 900 l-120 -260 M760 900 l120 -280" stroke="#2A9A8A" strokeWidth={10} /><Oi k={0.45} c="#0A0604" /></g>;
+  /* cuốn vở treo trên đinh, đèn pin soi */
+  if (has("voDinh")) return <g><R x={-300} y={-300} w={1680} h={2600} f="#2A2018" k={0} />{vach(14).map((_, i) => <path key={i} d={`M${-280 + i * 120} -300 V2300`} stroke="#3E3022" strokeWidth={26} />)}<R x={300} y={-300} w={160} h={2600} f="#8A7A4A" k={8} /><ChumDen x={1200} y={300} a={150} l={1200} w={360} k={0.55} /><circle cx={380} cy={560} r={16} fill="#8A8A92" stroke={LN} strokeWidth={4} /><path d="M380 560 L280 700 M380 560 L480 700" stroke="#C8B898" strokeWidth={6} /><g transform={`translate(380 ${960 + Math.sin(f / 20) * 6}) rotate(${Math.sin(f / 25) * 3}) scale(3.2)`}><P d="M-60 -80 L60 -84 L64 80 L-58 84Z" f="#8AB8D8" w={2} /><R x={-36} y={-40} w={72} h={36} f="#F6F2E6" k={1.5} r={3} /><ChuVo x={-30} y={-26} s={11} c="#2A3A8A">TUẤT</ChuVo><path d="M-60 -80 L-58 84" stroke="#4A6A8A" strokeWidth={4} /></g><Oi k={0.45} c="#06040A" /></g>;
+  /* trang vở đầy dòng, ngón tay dò */
+  if (has("voTrang") || has("dongCuoi")) { const cuoi = has("dongCuoi"); return <g><R x={-300} y={-300} w={1680} h={2600} f="#14101A" k={0} /><Quang x={540} y={1000} r={900} k={0.7} c="#FFF2C8" /><g transform={cuoi ? "translate(540 760) rotate(-2) scale(1.15)" : "translate(540 960) rotate(-2)"}><TrangVo dong={DONG_25} nhan={cuoi ? 7 : -1} y0={20} /></g><Oi k={0.5} c="#06040A" /></g>; }
+  /* con trâu đồng trong lòng bàn tay ông Bổng */
+  if (has("trau")) return <g><R x={-300} y={-300} w={1680} h={2600} f="#1A1420" k={0} /><ChumDen x={1200} y={200} a={130} l={1400} w={420} k={0.5} /><Tay x={540} y={1560} r={0} s={2.6} ngua /><TrauDong x={560} y={1330} s={2.2} r={-8} sang /><Oi k={0.45} c="#06040A" /></g>;
+  return <g><R x={-300} y={-300} w={1680} h={2600} f="#1A1420" k={0} /></g>;
+};
+
+export const CAN_BG: Record<string, BgTap> = {
+  matTromCan: { label: "Ảnh cận tập Mất trộm lên đền hỏi", variants: { gaoTai: "chia đôi: con trâu buộc gốc gạo | đôi bông tai trong khe tường", vo1: "cuốn vở mở, dòng 41 Nhà Kiểm xóm Trại vừa viết", bun: "bàn tay ông Bổng nhặt vật sáng dưới vũng bùn", heo: "đôi hèo trên giá nằm chéo, chĩa ra cửa sổ về bãi", ghe: "ghế nhựa đỏ trẻ con trong thùng xe", voDinh: "cuốn vở treo đinh, đèn pin soi", voTrang: "trang vở 35–42, ngón tay dò", dongCuoi: "dòng 42: Nhà ông Bổng · xe ba bánh · bụi tre · không lễ", trau: "con trâu đồng trong lòng bàn tay" }, render: (v) => <CCan variant={v} /> },
+};
